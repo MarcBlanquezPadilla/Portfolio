@@ -28,6 +28,7 @@ const projects = [
       "Graphics Programmer: Developed custom shaders to enhance the visual style and environmental effects across the different courses."
     ],
     teamSize: 4,
+    award: "Nominated for Larian Studios Maximum Creativity Award - Premis Ludi",
     duration: "1 month",
     tools: "Unity (C#)",
     githubLink: "https://github.com/oscaralonsoo/BitllesGame",
@@ -41,6 +42,7 @@ const projects = [
     description: "Paraules Màgiques is an educational children's game created by Torrats Games where you help the Bruixa Avorrida find her lost mice. Drag the correct letters to form words, use the owl's hints if you get stuck, and beat three difficulty levels. Furthermore, you can unlock a time trial mode to test your mental agility and vocabulary.",
     contributions: [
       "Sole programmer: Designed and developed the complete code architecture from scratch.",
+      "Local cooperative mode: Implemented a two-player LAN co-op over UDP sockets."
     ],
     teamSize: 3,
     duration: "1 month",
@@ -82,6 +84,23 @@ const projects = [
     tools: "Unity (C#)",
     githubLink: "https://github.com/MarcBlanquezPadilla/Voxland",
     buildLink: "https://github.com/MarcBlanquezPadilla/Voxland/releases/tag/v.0.1.0",
+    projectType: 1
+  },
+  {
+    title: "Defend the moon",
+    videoSrc: "resources/videos/Defend The Moon.mp4",
+    posterSrc: "resources/posters/DefendTheMoon.webp",
+    description: "A VR turret defense game developed in Unity for Meta Quest 3. Players defend a lunar base from waves of hostile robots by remotely controlling turrets through physical joysticks and in-world screens, while managing weapon overheat and moving around the base with teleportation.",
+    contributions: [
+      "Turret and player controls: Programmed the turret logic (horizontal/vertical rotation, alternating cannons, fire rate) and connected it to grabbable joysticks built with the Meta Interaction SDK, so the player controls the turret remotely.",
+      "Gameplay systems: Reworked the overheat system so it lives in the turret itself and notifies the UI through events, and took part in the game loop with waves, base durability and win/lose conditions.",
+      "Environment and VR setup: Built and assembled the lunar base and terrain, and configured the Meta XR Building Blocks (Camera Rig, Teleport, Grab, Poke and Ray interactions) for Meta Quest 3."
+    ],
+    teamSize: 4,
+    duration: "1 week",
+    tools: "Unity (C#), Meta XR SDK, Meta Quest 3",
+    githubLink: "https://github.com/MarcBlanquezPadilla/Defend-the-moon",
+    buildLink: "https://github.com/MarcBlanquezPadilla/Defend-the-moon/releases/tag/v.1.0",
     projectType: 1
   },
   {
